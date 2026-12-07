@@ -1,0 +1,19 @@
+.admin { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; color: var(--ink); }
+.admin h1 { font-family: var(--font-script); color: var(--rose-600); text-align: center; margin: 0 0 24px; }
+.admin h2 { font-size: 1rem; margin: 0 0 16px; color: var(--wine-700); }
+.admin-card { background: #fff; border-radius: 20px; padding: 20px; box-shadow: 0 10px 30px rgba(201, 24, 74, 0.12); margin-bottom: 16px; display: flex; flex-direction: column; gap: 12px; }
+.admin-card label { display: flex; flex-direction: column; gap: 6px; font-weight: 700; }
+.admin-card input { padding: 12px 14px; border: 2px solid var(--rose-200); border-radius: 14px; font: inherit; }
+.admin button { padding: 12px 18px; border: 0; border-radius: 14px; font: inherit; font-weight: 800; color: #fff; cursor: pointer; background: linear-gradient(135deg, #ff7aa2, #e5266a); }
+.admin button:disabled { opacity: 0.6; cursor: default; }
+.admin-error { color: var(--rose-600); font-weight: 700; margin: 0; }
+.admin-tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 16px; }
+.admin-tile { background: #fff; border-radius: 20px; padding: 18px 8px; text-align: center; font-size: 0.85rem; color: var(--wine-700); box-shadow: 0 10px 30px rgba(201, 24, 74, 0.12); }
+.admin-tile span { display: block; font-size: 2rem; font-weight: 800; color: var(--rose-600); }
+.admin-bars { list-style: none; margin: 0; padding: 0; display: flex; align-items: flex-end; gap: 4px; height: 180px; }
+.admin-bars li { flex: 1; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; gap: 4px; min-width: 0; }
+.admin-bars .bar { width: 100%; min-height: 2px; border-radius: 6px 6px 0 0; background: linear-gradient(180deg, #ff7aa2, #e5266a); }
+.admin-bars b { font-size: 0.7rem; }
+.admin-bars small { font-size: 0.6rem; color: var(--wine-700); }
+.admin-refresh { display: block; margin: 0 auto; }
+@media (max-width: 480px) { .admin-tiles { grid-template-columns: 1fr; } }

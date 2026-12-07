@@ -677,3 +677,17 @@ input:focus {
     display: none;
   }
 }
+
+/* ───────────── Bouton d'installation (PWA) ───────────── */
+.install-btn {
+  display: block;
+  margin: 20px auto 0;
+  padding: 12px 22px;
+  border: 2px solid var(--rose-400);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--rose-600);
+  font: inherit;
+  font-weight: 800;
+  cursor: pointer;
+}

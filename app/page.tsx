@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useState } from "react";
+import InstallButton from "../components/InstallButton";
 import FloatingHearts from "../components/FloatingHearts";
 import Logo from "../components/Logo";
 import LoveForm from "../components/LoveForm";
@@ -35,6 +36,8 @@ export default function Home() {
         </section>
 
         {run && <LoveResult key={run.id} data={run.data} />}
+
+        <InstallButton />
 
         <footer className="footer">Fait par Elvestino : l’amour ne se calcule pas vraiment. C'est juste un jeu</footer>
       </main>

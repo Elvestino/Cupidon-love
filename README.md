@@ -32,3 +32,17 @@ On prend `prénom 1` + `aime` + `prénom 2` (sans accents, sans espaces).
 - Vitesse de l'animation du calcul : `LETTER_DELAY` et `ROW_DELAY` dans `components/LoveResult.tsx`.
 - Couleurs : variables `--rose-*`, `--wine-*` en haut de `app/globals.css`.
 - Messages selon le pourcentage : `loveMessage` dans `lib/love.ts`.
+
+## Application installable (PWA)
+
+Le site est installable sur mobile et ordinateur (`app/manifest.ts`, `public/sw.js`, icônes dans `public/icons`).
+Sur Chrome, un bouton « Installer l'application » apparaît en bas de la page.
+
+## Tableau de bord admin
+
+- Page : `/admin` (non indexée). Elle affiche les visiteurs uniques, les visites et les installations.
+- Les statistiques sont stockées dans Netlify Blobs (`lib/store.ts`). En local, elles restent en mémoire.
+- Le mot de passe n'est **pas** dans le code : ajoute la variable d'environnement `ADMIN_PASSWORD`
+  dans Netlify (Site configuration, Environment variables), puis redéploie.
+- Pour tester en local, crée un fichier `.env.local` (déjà ignoré par git) contenant : `ADMIN_PASSWORD=ton_mot_de_passe`
+- Aucune donnée personnelle : un identifiant aléatoire est gardé dans le navigateur du visiteur.
