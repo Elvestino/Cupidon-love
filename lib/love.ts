@@ -90,7 +90,7 @@ export function computeLove(
 
   const tiles: Tile[] = [
     ...[...n1].map((char) => ({ char, origin: 0 as const })),
-    // ...[...CHOICE_WORDS[choice]].map((char) => ({ char, origin: 1 as const })),
+    ...[...CHOICE_WORDS[choice]].map((char) => ({ char, origin: 1 as const })),
     ...[...n2].map((char) => ({ char, origin: 2 as const })),
   ];
 
