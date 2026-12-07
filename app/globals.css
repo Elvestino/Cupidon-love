@@ -298,8 +298,7 @@ body {
   text-transform: uppercase;
   color: var(--wine-700);
 }
-input,
-select {
+input {
   width: 100%;
   padding: 14px 16px;
   border: 2px solid var(--rose-200);
@@ -311,24 +310,19 @@ select {
   outline: none;
   transition: border-color 0.2s, box-shadow 0.2s;
 }
-input:focus,
-select:focus {
+input:focus {
   border-color: var(--rose-400);
   box-shadow: 0 0 0 4px rgba(255, 92, 138, 0.22);
 }
-.choice-field select {
+.aime-badge {
   min-width: 118px;
-  border: 0;
+  padding: 14px 16px;
+  border-radius: 16px;
   background: linear-gradient(135deg, #ff7aa2, #e5266a);
   color: #fff;
+  font-size: 1.05rem;
   font-weight: 800;
   text-align: center;
-  text-align-last: center;
-  cursor: pointer;
-}
-.choice-field select option {
-  color: var(--ink);
-  background: #fff;
 }
 .error {
   grid-column: 1 / -1;
@@ -662,7 +656,7 @@ select:focus {
   .form-grid {
     grid-template-columns: 1fr;
   }
-  .choice-field select {
+  .aime-badge {
     width: 100%;
   }
   .card {

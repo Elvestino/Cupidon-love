@@ -1,18 +1,17 @@
 "use client";
 
 import { useState, type FormEvent } from "react";
-import { computeLove, type Choice, type LoveComputation } from "../lib/love";
+import { computeLove, type LoveComputation } from "../lib/love";
 import HeartIcon from "./HeartIcon";
 
 export default function LoveForm({ onResult }: { onResult: (data: LoveComputation) => void }) {
   const [name1, setName1] = useState("");
-  const [choice, setChoice] = useState<Choice>("aime");
   const [name2, setName2] = useState("");
   const [error, setError] = useState("");
 
   function handleSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
-    const data = computeLove(name1, choice, name2);
+    const data = computeLove(name1, "aime", name2);
     if (!data) {
       setError("Écris deux prénoms (avec au moins une lettre chacun) pour que Cupidon puisse viser.");
       return;
@@ -36,12 +35,7 @@ export default function LoveForm({ onResult }: { onResult: (data: LoveComputatio
         />
       </label>
 
-      <label className="field choice-field">
-        <select value={choice} onChange={(e) => setChoice(e.target.value as Choice)}>
-          {/* <option value="+">+</option> */}
-          <option value="aime" className="cursor-pointer">aime</option>
-        </select>
-      </label>
+      <span className="aime-badge">aime</span>
 
       <label className="field">
         <span>Second prénom</span>

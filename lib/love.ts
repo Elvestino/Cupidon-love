@@ -1,7 +1,6 @@
 export type Choice = "aime";
 
 export const CHOICE_WORDS: Record<Choice, string> = {
-  // "+": "plus",
   aime: "aime",
 };
 

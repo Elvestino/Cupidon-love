@@ -15,7 +15,7 @@ Pour une version de production : `npm run build` puis `npm start`.
 
 ## Comment ça calcule
 
-On prend `prénom 1` + `mot du choix` + `prénom 2` (sans accents, sans espaces).
+On prend `prénom 1` + `aime` + `prénom 2` (sans accents, sans espaces).
 
 1. **Ligne 1, les lettres.** On prend la première lettre pas encore vue, on compte toutes ses occurrences,
    on affiche le compte en dessous, puis on raye et on coche toutes ces occurrences.
@@ -25,13 +25,6 @@ On prend `prénom 1` + `mot du choix` + `prénom 2` (sans accents, sans espaces)
    - une somme supérieure ou égale à 10 est séparée en deux chiffres (15 devient `1 5`) ;
    - si le nombre de chiffres est impair, le chiffre du milieu est reporté à la ligne suivante.
 4. On recommence jusqu'à ce qu'il reste 2 chiffres : c'est le pourcentage.
-
-## Choix « + »
-
-« + » n'est pas une lettre, il est donc lu « plus » dans le calcul.
-Pour changer ça, modifie `CHOICE_WORDS` en haut de `lib/love.ts`
-(par exemple `"+": ""` pour ne rien ajouter entre les deux prénoms).
-
 
 ## Personnaliser
 
